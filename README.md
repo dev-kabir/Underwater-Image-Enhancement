@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This project is dedicated to enhancing the quality of underwater images through the application of the FUNIE-GAN (FusionGAN for Underwater Image Enhancement) technique. Underwater imaging poses unique challenges due to factors such as low light, reduced clarity, and color distortion. The primary objective of this project is to develop a solution for improving the visual quality of underwater images.
+This project focuses on implementing and evaluating an existing pre-trained FUNIE-GAN model for underwater image enhancement. It involves preparing underwater image datasets, simulating various image degradation effects, enhancing images using the model, and evaluating performance through MSE, PSNR, and FPS metrics.
 
 ## Data Collection and Preparation
 
